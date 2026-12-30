@@ -1,0 +1,12 @@
+{
+  "fresh": 3,
+  "expected": 6,
+  "feeds": {
+    "A/BTC": "fresh",
+    "A/ETH": "stale",
+    "A/SOL": "future",
+    "B/BTC": "fresh",
+    "B/ETH": "fresh",
+    "B/SOL": "missing"
+  }
+}

@@ -1,0 +1,8 @@
+{"now":1000,"ttl":60,"rows":[
+ {"route":"A/BTC","timestamp":999,"price":101},
+ {"route":"A/BTC","timestamp":899,"price":102},
+ {"route":"A/ETH","timestamp":940,"price":75},
+ {"route":"A/SOL","timestamp":1001,"price":33},
+ {"route":"B/BTC","timestamp":950,"price":100},
+ {"route":"B/ETH","timestamp":965,"price":73}
+]}
